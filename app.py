@@ -37,7 +37,7 @@ html, body, [class*="css"]{
 .title{
     font-size:42px;
     font-weight:bold;
-    color:#0f172a;
+    color:white;
     text-align:center;
 }
 
